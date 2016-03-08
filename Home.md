@@ -1,9 +1,9 @@
 Main Page
 
 * Micro-services
-  * Definition
-  * Usage
-  * Examples
+  * [[Definition|Mirco-definition]]
+  * [[Usage|Micro-usage]]
+  * [[Examples|Micro-example]]
 * Integration mechanisms
   * Example application
   * Communication
