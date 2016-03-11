@@ -1,0 +1,1 @@
+A micro-service-eket felhasználja pl az Amazon, az eBay, és a Netflix
