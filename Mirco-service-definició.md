@@ -2,7 +2,7 @@ Micro-services:
 
 Definíció:
 
-Nem találtam konkrét definicót, de a micro-service egy olyan architektúrális modellezési mód, amikor a tervezett monilitikus rendszert kis alkotó elemekre bontjuk, és önálló szolgáltatásokként, önálló erőforrásokkal, valamilyen jól definiált interfészen keresztül tesszük elérhetővé.
+Nem találtam konkrét definicót, de a micro-service egy olyan architektúrális modellezési mód, amikor a tervezett rendszert kis alkotó elemekre bontjuk, és önálló szolgáltatásokként, önálló erőforrásokkal, valamilyen jól definiált interfészen keresztül tesszük elérhetővé.
 
 A Micro-service architektúra kiépítéséhez sokféle szétválasztási módot használnak, amik közül van olyan amit a tervezési folyamat közben felmerülő főneveket, vagy igéket használják fel, de abban megegyeznek, hogy a funkcionlaitást bontják fel.
 
