@@ -1,4 +1,4 @@
-==Elkészítési metrikák==
+##Elkészítési metrikák
 
 A Micro-service-ek tervezése során a következő szempontok szerint szokták megtervezni a rendszert:
 
@@ -26,7 +26,7 @@ A tetszőleges fogalom menti felbontás annyit tesz hogy elosztott rendszert hoz
 
 A harmadik módszer arra tér ki, hogy hogyan lehet egy architektúrát felosztani, hogy skálázható legyen. Itt a klónozhatóság, avagy az egymás melleti kiszálgálás motivál. Ez a mircro-service-eknél kell, hogy teljesüljön, mivel adott esetben a load balancer alatt tudnunk kell definiálni több példányt is egy szolgáltatásból.
 
-==Architektúrális minták==
+##Architektúrális minták
 
 Mint korábban láthattuk vannak bizonyos telepítési módszerek, amik mentén szokás a mirco-service-eket felépíteni. Van aki az architektúrális tervezési minták közé sorolja a micro-service architektúrát, azonban nem lehet élesen elkülöníteni, mivel valamilyen csatolási módszerre szükség van, ami nem specifikus a micro-service-ek esetén, viszont más architektúrális mintákra jellemző.
 
