@@ -6,7 +6,7 @@
   * [Integráció](https://github.com/borlayda/dipterv2016-microservice/wiki/Integr%C3%A1ci%C3%B3s-mint%C3%A1k)
   * [Minta alkalmazások]()
 * Integrációs technológiák
-  * [Architektúrális minták]()
+  * [Telepítés](Integrációs-technológiák)
   * [Kommunikáció]()
 * Minta alkalmazás
   * Infrastruktúra terv
