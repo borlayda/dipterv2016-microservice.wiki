@@ -26,16 +26,18 @@ Mintapéldák: http://eventuate.io/exampleapps.html
 
 Linkek:
 
-Peter Van Garderen: [*Archivematica: Using Micro-Services and open-source software to deliver a conprehensive digital curation solution*](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.384.7168&rep=rep1&type=pdf#page=145)
+[1] Peter Van Garderen: [*Archivematica: Using Micro-Services and open-source software to deliver a conprehensive digital curation solution*](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.384.7168&rep=rep1&type=pdf#page=145)
 
-Manfred Sneps-Sneppe, Dmitry Namiot: [*Micro-service Architecture for Emerging Telecom Applications*](http://injoit.ru/index.php/j1/article/view/161/119)
+[2] Manfred Sneps-Sneppe, Dmitry Namiot: [*Micro-service Architecture for Emerging Telecom Applications*](http://injoit.ru/index.php/j1/article/view/161/119)
 
-Chris Richardson (Kong): [*Pattern: Microservices Architecture*](http://microservices.io/patterns/microservices.html)
+[3] Chris Richardson (Kong): [*Pattern: Microservices Architecture*](http://microservices.io/patterns/microservices.html)
 
-Jose Ignacio Fern ´ andez-Villamor, Carlos ´ A. Iglesias, Mercedes Garijo: [*Microservices: Lightwieght services descriptors for REST architectural style*](http://oa.upm.es/8128/1/INVE_MEM_2010_81293.pdf)
+[4] Jose Ignacio Fernández-Villamor, Carlos Á. Iglesias, Mercedes Garijo: [*Microservices: Lightwieght services descriptors for REST architectural style*](http://oa.upm.es/8128/1/INVE_MEM_2010_81293.pdf)
 
-Dimirty Namiot, Manfréd Sneps-Sneppe: [*On Mirco-services Architecture*](http://cyberleninka.ru/article/n/on-micro-services-architecture)
+[5] Dimirty Namiot, Manfréd Sneps-Sneppe: [*On Mirco-services Architecture*](http://cyberleninka.ru/article/n/on-micro-services-architecture)
 
-Augusto Ciuffolettia: [*Automated deployment of a microservice-based monitoring infrastructure*](http://ac.els-cdn.com/S187705091503077X/1-s2.0-S187705091503077X-main.pdf?_tid=83f9a800-e3fa-11e5-9747-00000aacb35e&acdnat=1457310260_fa7b3e651c221cf0307fbb2d6c7f59a6)
+[6] Augusto Ciuffolettia: [*Automated deployment of a microservice-based monitoring infrastructure*](http://ac.els-cdn.com/S187705091503077X/1-s2.0-S187705091503077X-main.pdf?_tid=83f9a800-e3fa-11e5-9747-00000aacb35e&acdnat=1457310260_fa7b3e651c221cf0307fbb2d6c7f59a6)
 
-Reagan Moore: [*Towards a Theory of Digital Preservation*](http://ijdc.net/index.php/ijdc/article/view/63/42)
+[7] Reagan Moore: [*Towards a Theory of Digital Preservation*](http://ijdc.net/index.php/ijdc/article/view/63/42)
+
+[8] Sebastián Peyrott: [An Introduction to Microservices, Part 1](https://auth0.com/blog/2015/09/04/an-introduction-to-microservices-part-1/)
