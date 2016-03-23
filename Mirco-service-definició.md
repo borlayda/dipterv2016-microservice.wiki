@@ -43,3 +43,5 @@ Mintapéldák: http://eventuate.io/exampleapps.html
 [7] Reagan Moore: [*Towards a Theory of Digital Preservation*](http://ijdc.net/index.php/ijdc/article/view/63/42)
 
 [8] Sebastián Peyrott: [An Introduction to Microservices, Part 1](https://auth0.com/blog/2015/09/04/an-introduction-to-microservices-part-1/)
+
+[9] James Lewis, Martin Fowler: [Microservices a definition of this new architectural term](http://martinfowler.com/articles/microservices.html)
