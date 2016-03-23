@@ -3,7 +3,7 @@
 * Micro-services
   * [Mirco-service definició](https://github.com/borlayda/dipterv2016-microservice/wiki/Mirco-service-definici%C3%B3)
   * [Minta alkalmazások](https://github.com/borlayda/dipterv2016-microservice/wiki/Micro-service-haszn%C3%A1lati-m%C3%B3dok)
-  * [Integráció](https://github.com/borlayda/dipterv2016-microservice/wiki/Integr%C3%A1ci%C3%B3s-mint%C3%A1k)
+  * [Integráció](https://github.com/borlayda/dipterv2016-microservice/wiki/Elkészítési-metrikák)
 * Integrációs technológiák
   * [Telepítés](Integrációs-technológiák)
   * [Kommunikáció]()
