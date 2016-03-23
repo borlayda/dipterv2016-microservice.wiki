@@ -10,11 +10,21 @@ A következő feladatokre kellenek technológiák:
 * A meglévő szolgáltatásokat hogyan tartsuk nyilván? (service registy)
 * Hogyan figyeljük meg a rendszert működés közben (monitorozás, loggolás)
 
-### Service registy:
+### Telepítés:
+
+### Környezet felderítés:
 
 ### Konfiguráció menedzsment:
 
+### Skálázás:
+
+### Load balancing:
+
 ### Virtualizálás:
+
+### Service registy:
+
+### Monitorozás, loggolás:
 
 ### Hivatkozások:
 
