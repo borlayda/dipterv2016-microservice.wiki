@@ -3,7 +3,7 @@
 * Micro-services
   * [Mirco-service definició](Mirco-service-definició)
   * [Minta alkalmazások](Micro-service-használati-módok)
-  * [Integráció](Elkészítési-metrikák)
+  * [Integráció](Előkészítési-metrikák)
 * Integrációs technológiák
   * [Telepítés](Integrációs-technológiák)
   * [Kommunikáció](Kommunikációs-technológiák)
