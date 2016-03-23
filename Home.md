@@ -1,7 +1,7 @@
 # dipterv2016-microservice
 
 * Micro-services
-  * [Mirco-service definició](/Mirco-service-definició)
+  * [Mirco-service definició](Mirco-service-definició)
   * [Minta alkalmazások](Micro-service-használati-módok)
   * [Integráció](Elkészítési-metrikák)
 * Integrációs technológiák
