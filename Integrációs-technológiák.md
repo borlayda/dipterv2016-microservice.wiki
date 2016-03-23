@@ -9,10 +9,12 @@ A következő feladatokre kellenek technológiák:
 * Hogyan lehet virtualizáltan ezt kivitelezni? (virtualizálás)
 * A meglévő szolgáltatásokat hogyan tartsuk nyilván? (service registy)
 
-Service registy:
+### Service registy:
 
-Konfiguráció menedzsment:
+### Konfiguráció menedzsment:
 
-Virtualizálás:
+### Virtualizálás:
+
+### Hivatkozások:
 
 [1] Sebastián Peyrott: [An Introduction to Microservices, Part 3: The Service Registry](https://auth0.com/blog/2015/10/02/an-introduction-to-microservices-part-3-the-service-registry/)
