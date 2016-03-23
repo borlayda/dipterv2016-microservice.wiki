@@ -6,7 +6,7 @@
   * [Integráció](Elkészítési-metrikák)
 * Integrációs technológiák
   * [Telepítés](Integrációs-technológiák)
-  * [Kommunikáció]()
+  * [Kommunikáció](Kommunikációs-technológiák)
 * Minta alkalmazás
   * Infrastruktúra terv
   * Kommunikációs terv
