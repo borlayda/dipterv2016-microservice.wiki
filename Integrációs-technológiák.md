@@ -8,6 +8,7 @@ A következő feladatokre kellenek technológiák:
 * Hogyan lehet egységesen használni a skálázott szolgáltatásokat? (load balance, konzisztencia fenntartás)
 * Hogyan lehet virtualizáltan ezt kivitelezni? (virtualizálás)
 * A meglévő szolgáltatásokat hogyan tartsuk nyilván? (service registy)
+* Hogyan figyeljük meg a rendszert működés közben (monitorozás, loggolás)
 
 ### Service registy:
 
