@@ -32,6 +32,8 @@ Ilyen a Pipes and fileter architektúrális minta [\[2\]](https://msdn.microsoft
 
 Egy másik elosztott rendszerekhez kitallált minta a subscriber/publisher[\[3\]](https://msdn.microsoft.com/en-us/library/ff649664.aspx), amely arra alapszik, hogy egy szolgáltatásnak szüksége van valamilyan adatra vagy funkcióra, és ezért feliratkozik egy másik szolgáltatásra. Ennek az lesz az eredménye, hogy bizonyos szolgáltatások bizonyos más szolgáltatásokhoz fognak kötődni, és annak megfelelően fognak egymással kommunikálni, hogy milyen feladatot kell végrehajtaniuk.
 
+### Hivatkozások:
+
 [1] Chris Richardson: [The Scale Cude](http://microservices.io/articles/scalecube.html)
 
 [2] Microsoft: [Pipes and Filters Pattern] (https://msdn.microsoft.com/en-us/library/dn568100.aspx)
