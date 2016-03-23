@@ -1,5 +1,3 @@
-##Elkészítési metrikák
-
 A Micro-service-ek tervezése során a következő szempontok szerint szokták megtervezni a rendszert:
 
 * Milyen szolgáltatásokat tud nyújtani a rendszer
