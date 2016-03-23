@@ -58,4 +58,4 @@ A következő feladatokre kellenek technológiák:
 
 [5] Jenkins: [ElasticBox CI](https://wiki.jenkins-ci.org/display/JENKINS/ElasticBox+CI)
 
-[6]
+[6] Chris Richardson: [Choosing a Microservices Deployment Strategy](https://www.nginx.com/blog/deploying-microservices/)
