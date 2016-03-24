@@ -95,3 +95,7 @@ Egyéb lehetőség, hogy a fejlesztő készít magának egy olyan szkriptet, ami
 [11] Chris Richardson: [Service registry pattern](http://microservices.io/patterns/service-registry.html)
 
 [12] David Liu: [Euraka at glance](https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance)
+
+[13] Hashicorp: [Consul](https://www.consul.io/)
+
+[14] Apache: [Zookeeper](http://zookeeper.apache.org/)
