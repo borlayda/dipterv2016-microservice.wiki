@@ -34,6 +34,8 @@ Egyéb lehetőség, hogy a fejlesztő készít magának egy olyan szkriptet, ami
 
 ### Skálázás:
 
+* Elastic Load Balancer:
+
 ### Load balancing:
 
 * HAProxy:
