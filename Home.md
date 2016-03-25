@@ -5,7 +5,7 @@
   * [Minta alkalmazások](Micro-service-használati-módok)
   * [Integráció](Előkészítési-metrikák)
 * Integrációs technológiák
-  * [Telepítés](Integrációs-technológiák)
+  * [Telepítés](Micro-service-építő-technológiák)
   * [Kommunikáció](Kommunikációs-technológiák)
 * Minta alkalmazás
   * Infrastruktúra terv
