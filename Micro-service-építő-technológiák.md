@@ -109,3 +109,7 @@ A telepítéshez és a rendszer állapotának a fenntartásához egy olyan eszk�
 [14] Apache: [Zookeeper](http://zookeeper.apache.org/)
 
 [15] Jenkins: [Jenkins](https://jenkins.io/index.html)
+
+[16] Netflix: [Eureka](https://github.com/Netflix/eureka/wiki)
+
+[17] Chef Software Inc.: [Chef](https://www.chef.io/chef/)
