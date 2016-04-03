@@ -6,9 +6,6 @@
 
 ##Bonyolult fejlesztés
 
-Előnyök-hátrányok:
-
-
 #Összehasonlítva a monolitikus architektúrával
 
 A mirco-service architektúrák a monolitikus architektúra ellentetjei, melyben az erőforrások központilag vannak jezelve, és minden funkció egy nagy interfészen keresztül érhető el. A monolitikus architektúra egyszerűen kiépíthető, könnyű tervezni és fejleszteni, azonban nehezen lehet kicserélni, nem elég robosztus, és nehezen skálázható, mivel az erőforrásokat közösen kezelik a funkciók.
